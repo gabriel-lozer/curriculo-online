@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- Faz o site funcionar corretamente em celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfólio - Gabriel Lozer</title>
+
+    <!-- Conecta o CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Cabeçalho principal -->
+    <header>
+
+        <h1>Gabriel Lozer da Vitoria</h1>
+
+        <!-- Botão do menu para celular -->
+        <button class="menu-mobile" onclick="abrirMenu()">
+            ☰
+        </button>
+
+        <!-- Menu de navegação -->
+        <nav id="menu">
+
+            <a href="index.html">Sobre Mim</a>
+
+            <a href="formacao.html">Formação</a>
+
+            <a href="portfolio.html">Portfólio</a>
+
+            <a href="contato.html">Contato</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Introdução -->
+        <section class="card">
+
+            <h2>Portfólio</h2>
+
+            <p>
+                Nesta seção estão alguns projetos e exercícios desenvolvidos durante meus estudos
+                na área de programação e tecnologia.
+            </p>
+
+            <p>
+                Tenho interesse em continuar desenvolvendo novos projetos futuramente,
+                principalmente relacionados a software, hardware e tecnologia.
+            </p>
+
+        </section>
+
+        <!-- Projeto em C -->
+        <section class="card">
+
+            <h2>Programação Estruturada em C</h2>
+
+            <p>
+                Repositório contendo exercícios e atividades desenvolvidas utilizando linguagem C,
+                com foco em lógica de programação e programação estruturada.
+            </p>
+
+            <a href="https://github.com/gabriel-lozer/prog-estruturada" target="_blank">
+
+                Acessar projeto no GitHub
+
+            </a>
+
+        </section>
+
+        <!-- Projeto em Python -->
+        <section class="card">
+
+            <h2>Funções em Python</h2>
+
+            <p>
+                Projeto voltado para prática de funções em Python,
+                trabalhando organização de código e reutilização de funções.
+            </p>
+
+            <a href="https://github.com/gabriel-lozer/funcoes-python" target="_blank">
+
+                Acessar projeto no GitHub
+
+            </a>
+
+        </section>
+
+        <!-- Botão de tema -->
+        <button class="tema-btn" onclick="trocarTema()">
+
+            Alternar Tema
+
+        </button>
+
+    </main>
+
+    <!-- Conecta o JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

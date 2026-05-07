@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contato - Gabriel Lozer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Gabriel Lozer da Vitoria</h1>
+
+        <button class="menu-mobile" onclick="abrirMenu()">
+            ☰
+        </button>
+
+        <nav id="menu">
+
+            <a href="index.html">Sobre Mim</a>
+
+            <a href="formacao.html">Formação</a>
+
+            <a href="portfolio.html">Portfólio</a>
+
+            <a href="contato.html">Contato</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>Contato</h2>
+
+            <p>
+                Você pode entrar em contato comigo através do formulário abaixo.
+            </p>
+
+            <form onsubmit="validarFormulario(event)">
+
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <input type="email" id="email" placeholder="Digite seu email">
+
+                <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+                <button type="submit" class="enviar-btn">
+
+                    Enviar Mensagem
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Email</h2>
+
+            <p>
+                gabrielvitoria900@gmail.com
+            </p>
+
+        </section>
+
+        <button class="tema-btn" onclick="trocarTema()">
+
+            Alternar Tema
+
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
